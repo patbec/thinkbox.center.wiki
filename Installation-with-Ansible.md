@@ -4,7 +4,7 @@ Continue to a [tutorial for Ansible](https://der-mow.de/ansible/2021/09/22/ansib
 
 **playbook.yml**
 ```
-- name: Installation ngnix with overview-page
+- name: Installation nginx with overview-page
   hosts: servers
   tasks:
     - name: Install nginx application
