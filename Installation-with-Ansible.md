@@ -20,7 +20,7 @@ Continue to a [tutorial for Ansible](https://der-mow.de/ansible/2021/09/22/ansib
 
     - name: Copy website for nginx
       git:
-        repo: 'https://github.com/patbec/homeserver-startpage.git'
+        repo: 'https://github.com/patbec/thinkbox-vpn.de.git'
         dest: /var/www/html
         clone: yes
       become: true
